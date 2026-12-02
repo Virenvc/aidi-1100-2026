@@ -32,20 +32,21 @@ If you changed anything from your A3 design, list it here with the reason.
 
 ## Part 2 · Data pipeline (ETL)
 
-Load the data your features need into a small local database, such as **SQLite** or **DuckDB**.
+Build an import that turns the raw files into the clean, feature-ready data your server reads.
 
-- **Extract and load** the PLUTO lots (and the sales, if any feature or lookup needs them) into tables with a **defined schema**: column names, types, and the key, such as BBL.
+- **Extract and load** the PLUTO lots (and the sales, if any feature or lookup needs them) with a **defined schema**: column names, types, and the key, such as BBL.
+- **Choose your storage:** a Parquet or CSV file is enough for this data. Use SQLite or DuckDB if you want the practice. Justify your choice in a jot note.
 - **Rerunnable:** running the import twice must not duplicate rows.
-- **Data contract:** validate each record before loading. Examples are a valid BBL, a five-digit ZIP, a non-negative lot area, and a parseable date. Records that fail go to a **rejects table or log with a reason**. They never go into your main tables.
-- **Scheduled:** show how the import would run on a schedule, using cron, a scheduler library, or a GitHub Actions workflow. Running it by hand in the recording is fine. Note which source would change, such as new monthly sales or a new PLUTO release, and what your import does when it does.
+- **Data contract:** validate each record before loading. Examples are a valid BBL, a five-digit ZIP, a non-negative lot area, and a parseable date. Records that fail go to a **rejects file or log with a reason**. They never reach your clean data.
 - **Show a bad record:** feed the import at least one record that breaks your contract and show where it ends up.
+- **When the data changes (jot note, no build):** which source would change, such as a new PLUTO release or new sales, and what your import would do when it does.
 
 ## Part 3 · Inference feature pipeline
 
 Build the path from a request to model features:
 
 1. **Find the lot.** Normalize the address and look it up. Return **one lot**, **no lot**, or **several lots**. Expect gaps: matching cleaned-up sale addresses against PLUTO and the city's address directory found the right single lot for about **93%** of 2025 sales, so your lookup won't be perfect either. Decide which address formats you support.
-2. **Load its data** from your database, not from the raw files.
+2. **Load its data** from your imported data, not from the raw files.
 3. **Build the features with the same feature module from A4.** Don't write a second version.
 4. **Predict** with your saved model and metadata.
 

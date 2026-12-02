@@ -24,7 +24,7 @@ Before any code, write the spec your agent builds from. Base it on your A3 desig
 
 - **Intent:** what you're building in A4 (one or two lines).
 - **Scope:** what it must do.
-- **Exclusions:** what it must **not** do. For example: no API yet, no database yet, and no peeking at July–December.
+- **Exclusions:** what it must **not** do. For example: no API yet, no serving pipeline yet, and no peeking at July–December.
 - **Acceptance checks:** the exact results that mean it works. Include the reference counts in Part 2.
 
 If you changed any A3 decision, list it here with the reason.

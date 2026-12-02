@@ -87,9 +87,6 @@ A harness is the set of files your agent reads before it works: an entry file su
    - State what one row represents and why.
    - What do you do with several sales of the same lot?
 
-4. **One feature that would leak**
-   - Name **one tempting feature that would leak** (known in your data but not when a prediction is made) and say why you excluded it. Your feature list goes in Part 4.
-
 ## Part 3 · Research decisions
 
 Research each area and decide what you'll do in A4. **This part is decisions only: no code, no models trained.** **Your choices must fit the models you pick and this data.** Your agent can help with the research. You make the call.
@@ -141,6 +138,10 @@ List at least five features you'll use. For each one, one line:
 
 - **What it is and where it comes from:** for example, "lot area, from PLUTO `lotarea`" or "building age, from the sale date minus PLUTO `yearbuilt`".
 - **How you'll get it from an address and a date.**
+
+Then add:
+
+- **One column you left out:** name one tempting column from the sales workbook that you can't build from an address and a date, and say why using it would make your model look better than it is.
 
 ---
 
