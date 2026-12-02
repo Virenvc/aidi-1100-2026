@@ -1,6 +1,6 @@
 # Assignment 5 · Serve it: a FastAPI endpoint with its data pipelines
 
-Your A4 model only helps someone if it can answer a request. In this assignment you put it behind a **FastAPI endpoint** (extending your Assignment 2 app) and build the **data pipelines** that load the data and build its features **at prediction time**, using the features you chose in A3 Part 4.
+Your A4 model only helps someone if it can answer a request. In this assignment you put it behind a **FastAPI endpoint** (extending your Assignment 2 app), package it in a **Docker container**, and build the **data pipelines** that load the data and build its features **at prediction time**, using the features you chose in A3 Part 4.
 
 The hard part is not the endpoint. It's making sure that the features you build for a request are **exactly the features you trained on**, and that bad data can't quietly reach your model.
 
@@ -9,7 +9,7 @@ Use your harness and your coding agent. You make the decisions and check the age
 ## What you submit
 
 1. A link to your **public course GitHub repo** with your code, tests, and **`A5.md`** (or PDF) for Part 1.
-2. **A separate recording, 8 minutes or less**, with your **screen, voice and face**. Run the import (including a bad record), call `/predict` for a good address and a problem address, and run your tests.
+2. **A separate recording, 8 minutes or less**, with your **screen, voice and face**. Run the import (including a bad record), start your container, call `/predict` for a good address and a problem address, and run your tests.
 
 ### Rules (same as before)
 
@@ -57,6 +57,7 @@ Extend your Assignment 2 FastAPI app with `/predict`:
 - **The request** takes an address and a proposed sale date, validated with a Pydantic model.
 - **The response** includes the probability, the class, and enough metadata to trace it, such as the model version, the PLUTO version, and the lot's BBL.
 - **Clear errors:** an address that matches no lot, an ambiguous address, and an invalid date each get a sensible status code and a message the caller can act on. None of them should crash the app.
+- **Run it in Docker:** write a `Dockerfile` so that `docker build` and `docker run` serve `/predict` on any machine. Decide whether the model and imported data are copied into the image or mounted when it runs, and justify it in a jot note.
 
 ## Part 5 · Tests
 
@@ -74,7 +75,7 @@ Write automated tests (e.g. `pytest` with FastAPI's `TestClient`):
 |---|---|
 | **30%** · Spec and decisions | Part 1: a spec the code follows, sensible error behavior, a data contract that fits your features, and changes from A3 explained. |
 | **30%** · Verification | The parity test passes, the contract rejects the bad record, and the endpoint tests pass. |
-| **20%** · Working implementation | The import, the lookup and `/predict` run end to end on your machine. |
+| **20%** · Working implementation | The import, the lookup and `/predict` run end to end, with `/predict` served from your Docker container. |
 | **20%** · Explanation | The recording and any follow-up: you can explain your pipelines and the code your agent wrote. |
 
 **Open book, AI encouraged.** Use notes, the lecture site, documentation and your coding agent.
