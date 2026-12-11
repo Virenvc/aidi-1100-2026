@@ -1,0 +1,25 @@
+{
+    "model_version": "1.0",
+    "selected_config": "03_log_transform",
+    "model_type": "Logistic regression",
+    "log_transform": true,
+    "training_start": "2025-01-01",
+    "training_end": "2025-06-30",
+    "training_rows": 3750,
+    "pluto_version": "24v2",
+    "features": [
+        "zipcode",
+        "lotarea",
+        "bldgarea",
+        "numfloors",
+        "building_age",
+        "bldgclass",
+        "area_per_unit"
+    ],
+    "decision_threshold": 0.5,
+    "cv_brier": 0.1949227970797792,
+    "cv_roc_auc": 0.7665724473891957,
+    "best_parameters": {
+        "model__C": 0.8531678524172814
+    }
+}

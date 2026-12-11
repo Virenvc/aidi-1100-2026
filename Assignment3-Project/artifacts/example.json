@@ -1,0 +1,26 @@
+{
+    "raw_pluto_record": {
+        "block": 11285,
+        "lot": 36,
+        "zipcode": 11411.0,
+        "bldgclass": "B3",
+        "lotarea": 4000.0,
+        "bldgarea": 1240.0,
+        "numfloors": 2.0,
+        "unitsres": 2.0,
+        "yearbuilt": 1940.0,
+        "borough": 4
+    },
+    "sale_date": "2025-01-02",
+    "features": {
+        "zipcode": "11411",
+        "lotarea": 4000.0,
+        "bldgarea": 1240.0,
+        "numfloors": 2.0,
+        "building_age": 85.0,
+        "bldgclass": "B3",
+        "area_per_unit": 620.0
+    },
+    "probability_class_1": 0.5964698024538382,
+    "prediction": 1
+}

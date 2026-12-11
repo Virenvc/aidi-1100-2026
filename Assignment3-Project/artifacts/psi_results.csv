@@ -1,0 +1,8 @@
+feature,psi,status
+zipcode,0.02793156352886361,Low drift
+bldgarea,0.006476351556669164,Low drift
+bldgclass,0.005764339577678057,Low drift
+building_age,0.005754268521520795,Low drift
+lotarea,0.004196269835794169,Low drift
+area_per_unit,0.003857822227860414,Low drift
+numfloors,0.0007669200292859117,Low drift

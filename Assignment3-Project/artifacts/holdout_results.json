@@ -1,0 +1,24 @@
+{
+    "selected_model": "03_log_transform",
+    "holdout_start": "2025-07-01",
+    "holdout_end": "2025-12-31",
+    "holdout_records": 4144,
+    "decision_threshold": 0.5,
+    "cv_brier": 0.1949227970797792,
+    "holdout_brier": 0.1936792382537996,
+    "cv_roc_auc": 0.7665724473891957,
+    "holdout_roc_auc": 0.7725459455667789,
+    "holdout_accuracy": 0.7036679536679536,
+    "brier_difference": -0.001243558825979596,
+    "roc_auc_difference": 0.005973498177583192,
+    "confusion_matrix": [
+        [
+            1324,
+            620
+        ],
+        [
+            608,
+            1592
+        ]
+    ]
+}
