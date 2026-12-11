@@ -1,0 +1,57 @@
+{
+    "config": {
+        "name": "02_forest",
+        "model": "forest",
+        "log_transform": false,
+        "drop_features": [],
+        "random_state": 42,
+        "n_iter": 10
+    },
+    "features": [
+        "zipcode",
+        "lotarea",
+        "bldgarea",
+        "numfloors",
+        "building_age",
+        "bldgclass",
+        "area_per_unit"
+    ],
+    "best_parameters": {
+        "model__n_estimators": 200,
+        "model__min_samples_leaf": 2,
+        "model__max_features": 0.5,
+        "model__max_depth": 5
+    },
+    "fold_results": [
+        {
+            "fold": 1,
+            "training_rows": 1233,
+            "validation_rows": 587,
+            "brier": 0.20201362260066608,
+            "roc_auc": 0.7495298874080343
+        },
+        {
+            "fold": 2,
+            "training_rows": 1820,
+            "validation_rows": 629,
+            "brier": 0.19458746719104597,
+            "roc_auc": 0.7701678010096674
+        },
+        {
+            "fold": 3,
+            "training_rows": 2449,
+            "validation_rows": 662,
+            "brier": 0.19114796896492334,
+            "roc_auc": 0.7791688177594218
+        },
+        {
+            "fold": 4,
+            "training_rows": 3111,
+            "validation_rows": 639,
+            "brier": 0.20327825362977947,
+            "roc_auc": 0.7490453861981639
+        }
+    ],
+    "mean_brier": 0.19775682809660372,
+    "mean_roc_auc": 0.7619779730938219
+}

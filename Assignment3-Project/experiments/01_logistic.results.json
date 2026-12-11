@@ -1,0 +1,54 @@
+{
+    "config": {
+        "name": "01_logistic",
+        "model": "logistic",
+        "log_transform": false,
+        "drop_features": [],
+        "random_state": 42,
+        "n_iter": 10
+    },
+    "features": [
+        "zipcode",
+        "lotarea",
+        "bldgarea",
+        "numfloors",
+        "building_age",
+        "bldgclass",
+        "area_per_unit"
+    ],
+    "best_parameters": {
+        "model__C": 0.8531678524172814
+    },
+    "fold_results": [
+        {
+            "fold": 1,
+            "training_rows": 1233,
+            "validation_rows": 587,
+            "brier": 0.20768037387662724,
+            "roc_auc": 0.7329819241708388
+        },
+        {
+            "fold": 2,
+            "training_rows": 1820,
+            "validation_rows": 629,
+            "brier": 0.19821263623162527,
+            "roc_auc": 0.7579812782308336
+        },
+        {
+            "fold": 3,
+            "training_rows": 2449,
+            "validation_rows": 662,
+            "brier": 0.19878897350118674,
+            "roc_auc": 0.756798989601003
+        },
+        {
+            "fold": 4,
+            "training_rows": 3111,
+            "validation_rows": 639,
+            "brier": 0.20699521020348816,
+            "roc_auc": 0.7349537037037037
+        }
+    ],
+    "mean_brier": 0.20291929845323187,
+    "mean_roc_auc": 0.7456789739265949
+}

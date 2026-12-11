@@ -1,0 +1,52 @@
+{
+    "config": {
+        "name": "00_benchmark",
+        "model": "benchmark",
+        "log_transform": false,
+        "drop_features": [],
+        "random_state": 42,
+        "n_iter": 10
+    },
+    "features": [
+        "zipcode",
+        "lotarea",
+        "bldgarea",
+        "numfloors",
+        "building_age",
+        "bldgclass",
+        "area_per_unit"
+    ],
+    "best_parameters": {},
+    "fold_results": [
+        {
+            "fold": 1,
+            "training_rows": 1233,
+            "validation_rows": 587,
+            "brier": 0.444633730834753,
+            "roc_auc": 0.5
+        },
+        {
+            "fold": 2,
+            "training_rows": 1820,
+            "validation_rows": 629,
+            "brier": 0.4483306836248013,
+            "roc_auc": 0.5
+        },
+        {
+            "fold": 3,
+            "training_rows": 2449,
+            "validation_rows": 662,
+            "brier": 0.4501510574018127,
+            "roc_auc": 0.5
+        },
+        {
+            "fold": 4,
+            "training_rows": 3111,
+            "validation_rows": 639,
+            "brier": 0.4507042253521127,
+            "roc_auc": 0.5
+        }
+    ],
+    "mean_brier": 0.4484549243033699,
+    "mean_roc_auc": 0.5
+}
